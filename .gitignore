@@ -8,6 +8,11 @@ hugo-blog/
 .claude/
 hugo.zip
 
+# 简历生成器（本地专用，含隐私信息，勿上传）
+_resume-builder/
+resume-lab/
+*.resume.pdf
+
 # OS
 .DS_Store
 Thumbs.db
